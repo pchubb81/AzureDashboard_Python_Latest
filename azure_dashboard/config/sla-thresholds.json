@@ -1,0 +1,97 @@
+{
+  "slaThresholds": {
+    "sql": {
+      "threshold": 100,
+      "unit": "msec",
+      "description": "SQL calls above 100 msec",
+      "keywords": ["sql", "database", "query", "db"]
+    },
+    "quote": {
+      "threshold": 1000,
+      "unit": "msec",
+      "description": "Quote outliers above 1000 msec",
+      "keywords": ["quote", "quotes", "quotation"]
+    },
+    "api": {
+      "threshold": 1000,
+      "unit": "msec",
+      "description": "API transactions above 1000 msec",
+      "keywords": ["api", "transaction", "http", "request", "response"]
+    },
+    "kafka": {
+      "threshold": 100,
+      "unit": "msec",
+      "description": "Kafka outliers above 100 msec",
+      "keywords": ["kafka", "message", "queue", "stream"]
+    },
+    "redis": {
+      "threshold": 50,
+      "unit": "msec",
+      "description": "Redis cache above 50 msec",
+      "keywords": ["redis", "cache", "memory"]
+    },
+    "blob": {
+      "threshold": 50,
+      "unit": "msec",
+      "description": "Blob outliers above 50 msec",
+      "keywords": ["blob", "storage", "azure_blob"]
+    },
+    "jvm": {
+      "cpu": {
+        "threshold": 70,
+        "unit": "percent",
+        "description": "JVM CPU above 70%",
+        "keywords": ["jvm_cpu", "java_cpu", "cpu"]
+      },
+      "memory": {
+        "threshold": 70,
+        "unit": "percent",
+        "description": "JVM Memory above 70%",
+        "keywords": ["jvm_memory", "java_memory", "heap"]
+      }
+    },
+    "sqlserver": {
+      "cpu": {
+        "threshold": 70,
+        "unit": "percent",
+        "description": "SQL Server CPU above 70%",
+        "keywords": ["sqlserver_cpu", "mssql_cpu", "server_cpu"]
+      },
+      "memory": {
+        "threshold": 70,
+        "unit": "percent",
+        "description": "SQL Server Memory above 70%",
+        "keywords": ["sqlserver_memory", "mssql_memory", "server_memory"]
+      }
+    },
+    "overall": {
+      "threshold": 1000,
+      "unit": "msec",
+      "description": "Overall operations above 1000 msec",
+      "keywords": ["overall", "traceid", "operationid", "operation", "trace"]
+    },
+    "radar": {
+      "threshold": 100,
+      "unit": "msec",
+      "description": "RADAR outliers above 100 msec",
+      "keywords": ["radar"]
+    }
+  },
+  "columnMappings": {
+    "time": ["time", "timestamp", "datetime", "date", "created_at", "recorded_at"],
+    "duration": ["duration", "elapsed", "time_taken", "response_time", "latency"],
+    "operation": ["operation", "operation_name", "op", "action", "method"],
+    "traceid": ["traceid", "trace_id", "traceId", "correlationId", "correlation_id"],
+    "operationid": ["operationid", "operation_id", "operationId", "requestId", "request_id"],
+    "service": ["service", "service_name", "component", "source"],
+    "status": ["status", "status_code", "statusCode", "result"],
+    "cpu": ["cpu", "cpu_usage", "cpu_percent", "processor"],
+    "memory": ["memory", "memory_usage", "mem_percent", "ram"]
+  },
+  "unitConversions": {
+    "sec_to_msec": 1000,
+    "min_to_msec": 60000,
+    "ms_to_msec": 1,
+    "msec_to_msec": 1
+  }
+}
